@@ -242,6 +242,15 @@ footer{margin-top:2.5rem;background:var(--coffee-900);color:#D7CCC8;padding:2rem
   .corridor-metrics h4{grid-column:1/-1;margin-bottom:.6rem}
   .cm-item .m-big{min-height:1.9rem;display:flex;align-items:flex-end}
 }
+
+.report-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.report .report-meta{font-size:.82rem;margin:.9rem 0 0}
+@media (max-width:860px){
+  .report-actions{flex-wrap:nowrap}
+  .report-actions .btn{flex:1 1 0;width:auto;min-width:0;padding-left:.7rem;padding-right:.7rem}
+}
+@media (max-width:520px){.report-actions{gap:.5rem}.report-actions .btn{white-space:nowrap;font-size:.84rem;gap:.35rem;padding-left:.55rem;padding-right:.55rem}.report-actions .btn svg{width:15px;height:15px;flex:none}}
+@media (max-width:360px){.report-actions{flex-wrap:wrap}.report-actions .btn{flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -398,10 +407,14 @@ footer{margin-top:2.5rem;background:var(--coffee-900);color:#D7CCC8;padding:2rem
 
   <section id="report">
     <div class="card report reveal">
-      <span class="card-tag">Technical Documentation</span>
+      <span class="card-tag">Full Report</span>
       <h3>Draft Report: Addis Ababa Tourism Value Network &amp; Destination Potential Study</h3>
       <p>Covers Part I (Desk Review, Conceptual Framework &amp; Methodology), Part II (International Visitor &amp; Resident Demand), and Part III (Asset Readiness, Local MSME Sourcing &amp; Inclusion).</p>
-      <button class="btn btn-primary" onclick="window.print()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print / Save Hub Summary as PDF</button>
+      <div class="report-actions">
+        <a class="btn btn-primary" href="IMALU_Tourism_Value_Network_Designed_Report.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download PDF</a>
+        <a class="btn btn-secondary" href="IMALU_-_Value_Network_Report__Draft_.docx" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download Word</a>
+      </div>
+      <p class="report-meta">Designed PDF: 81 pages, 7.4 MB &nbsp;·&nbsp; Editable Word version: 10.6 MB</p>
     </div>
   </section>
   <section id="cite">
